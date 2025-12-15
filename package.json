@@ -1,0 +1,31 @@
+{
+  "name": "kiryl-pekarski",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev:frontend": "pnpm --filter @kiryl-pekarski/frontend dev",
+    "dev:backend": "pnpm --filter @kiryl-pekarski/backend start:dev",
+    "dev:packages": "pnpm -r --filter \"./packages/**\" dev",
+    "dev:apps": "concurrently -p name -n backend,frontend -c blue,white \"pnpm dev:backend\" \"pnpm dev:frontend\"",
+    "dev": "concurrently -p name -n packages,apps -c cyan,magenta \"pnpm dev:packages\" \"pnpm dev:apps\"",
+    "build:frontend": "pnpm --filter @kiryl-pekarski/frontend build",
+    "build:backend": "pnpm --filter @kiryl-pekarski/backend build",
+    "build:packages": "pnpm -r --filter \"./packages/**\" build",
+    "build:apps": "concurrently -p name -n backend,frontend -c blue,white \"pnpm build:backend\" \"pnpm build:frontend\"",
+    "build": "concurrently -p name -n packages,apps -c cyan,magenta \"pnpm build:packages\" \"pnpm build:apps\"",
+    "lint": "set NODE_OPTIONS=\"--experimental-strip-types\" && pnpm -r lint"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.14.0",
+  "devDependencies": {
+    "@kiryl-pekarski/eslint-config": "workspace:*",
+    "concurrently": "^9.2.1",
+    "prettier": "3.7.4",
+    "typescript": "^5.9.3"
+  }
+}

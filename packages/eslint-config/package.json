@@ -1,0 +1,29 @@
+{
+  "name": "@kiryl-pekarski/eslint-config",
+  "version": "0.0.1",
+  "main": "index.js",
+  "type": "module",
+  "exports": {
+    ".": {
+      "import": "./dist/baseConfig.js",
+      "types": "./dist/baseConfig.d.ts"
+    },
+    "./createConfig": {
+      "import": "./dist/createConfig.js",
+      "types": "./dist/createConfig.d.ts"
+    }
+  },
+  "scripts": {
+    "dev": "tsc --watch --preserveWatchOutput",
+    "build": "tsc"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.2",
+    "@types/node": "^25.0.2",
+    "eslint": "^9.39.2",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-prettier": "^5.5.4",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.49.0"
+  }
+}
