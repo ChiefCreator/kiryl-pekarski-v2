@@ -1,0 +1,13 @@
+@use "sass:math";
+
+@mixin max($size) {
+  @if (math.unit($size) == "px") {
+    @media (max-width: ($size - 0.5px)) {
+      @content;
+    }
+  } @else {
+    @media (max-width: $size) {
+      @content;
+    }
+  }
+}

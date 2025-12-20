@@ -1,0 +1,32 @@
+@use "./mixins/max" as *;
+@use "./breakpoints" as *;
+
+:root {
+  // Transition
+  --transition-primary: ease-out;
+
+  // Container
+  --container-padding: 20px;
+
+  // Color
+  --color-primary: #ff4900;
+  --color-primary--dark: #cf3b00;
+
+  --color-neutral-main: #0f0f0f;
+  --color-neutral-main--light: #1d1c1c;
+  --color-neutral-main--lighten: #2d2b2b;
+  --color-neutral-main--dark: #333333;
+  --color-neutral-main--darken: #292929;
+
+  --color-neutral-contrast: #f0f0f0;
+  --color-neutral-contrast--light: #f0f0f0;
+  --color-neutral-contrast--lighten: #f0f0f0;
+  --color-neutral-contrast--dark: #d9d9d9;
+  --color-neutral-contrast--darken: #c2beba;
+}
+
+@include max($mobile-l) {
+  :root {
+    --container-padding: 10px;
+  }
+}

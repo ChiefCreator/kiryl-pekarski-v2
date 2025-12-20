@@ -3,6 +3,8 @@ import type { Metadata } from "next";
 
 import { APP } from "../src/configs/app.config";
 
+import "@/apps/frontend/src/assets/styles/index.scss";
+
 export const metadata: Metadata = {
   title: {
     default: APP.fullTitle,
