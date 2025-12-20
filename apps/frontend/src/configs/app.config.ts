@@ -9,4 +9,5 @@ export const APP = {
   description:
     "Я Fullstack Developer с опытом создания стильных, производительных, анимированных и доступных веб-приложений и сайтов на базе современных технологий.",
   author: AUTHOR.name,
+  category: "web development",
 };
