@@ -4,6 +4,9 @@ import type { Metadata } from "next";
 import { APP } from "../src/configs/app.config";
 
 import "@/apps/frontend/src/assets/styles/index.scss";
+import clsx from "clsx";
+
+import { cinematografica } from "../src/assets/fonts/cinematografica";
 
 export const metadata: Metadata = {
   title: {
@@ -93,7 +96,7 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: BaseLayoutProps) {
   return (
     <html lang="en">
-      <body>{children}</body>
+      <body className={clsx(cinematografica.variable)}>{children}</body>
     </html>
   );
 }
