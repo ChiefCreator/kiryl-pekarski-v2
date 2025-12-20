@@ -8,7 +8,7 @@
   "scripts": {
     "dev:frontend": "pnpm --filter @kiryl-pekarski/frontend dev",
     "dev:backend": "pnpm --filter @kiryl-pekarski/backend start:dev",
-    "dev:packages": "pnpm -r --filter \"./packages/**\" dev",
+    "dev:packages": "pnpm -r --filter \"./packages/**\" --parallel dev",
     "dev:apps": "concurrently -p name -n backend,frontend -c blue,white \"pnpm dev:backend\" \"pnpm dev:frontend\"",
     "dev": "concurrently -p name -n packages,apps -c cyan,magenta \"pnpm dev:packages\" \"pnpm dev:apps\"",
     "build:frontend": "pnpm --filter @kiryl-pekarski/frontend build",
