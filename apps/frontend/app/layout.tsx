@@ -7,6 +7,7 @@ import "@/apps/frontend/src/assets/styles/index.scss";
 import clsx from "clsx";
 
 import { cinematografica } from "../src/assets/fonts/cinematografica";
+import Providers from "../src/components/provider/Providers";
 
 export const metadata: Metadata = {
   title: {
@@ -96,7 +97,9 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: BaseLayoutProps) {
   return (
     <html lang="en">
-      <body className={clsx(cinematografica.variable)}>{children}</body>
+      <body className={clsx(cinematografica.variable)}>
+        <Providers>{children}</Providers>
+      </body>
     </html>
   );
 }
