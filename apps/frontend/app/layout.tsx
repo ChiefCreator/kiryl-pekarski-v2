@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 
 import Providers from "@/src/components/provider/Providers";
 
+import { bebasNewPro } from "@/src/assets/fonts/bebas-new-pro";
 import { cinematografica } from "@/src/assets/fonts/cinematografica";
 import { APP } from "@/src/configs/app.config";
 
@@ -97,7 +98,7 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: BaseLayoutProps) {
   return (
     <html lang="en">
-      <body className={clsx(cinematografica.variable)}>
+      <body className={clsx(cinematografica.variable, bebasNewPro.variable)}>
         <Providers>{children}</Providers>
       </body>
     </html>
