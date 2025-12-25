@@ -1,8 +1,12 @@
-import clsx from "clsx";
-import React, { memo, useEffect, useId, useState } from "react";
 import type { LiquidGlassSettings } from "../../types/liquid-glass.type";
-import { generateShaderDisplacementMap } from "../../utils/generateShaderDisplacementMap";
+
+import React, { memo, useEffect, useId, useState } from "react";
+
 import GlassFilter from "../GlassFilter/GlassFilter";
+
+import { generateShaderDisplacementMap } from "../../utils/generateShaderDisplacementMap";
+
+import clsx from "clsx";
 import styles from "./GlassContainer.module.scss";
 
 type GlassContainerProps = React.PropsWithChildren<

@@ -1,13 +1,16 @@
 "use client";
 
-import type { WithBaseComponentProps } from "@/packages/shared/dist/types/base";
-import clsx from "clsx";
-import { useMemo, type RefObject } from "react";
-import useComponentRef from "../../../hooks/common/useComponentRef";
-import useRelativeMousePosition from "../../../hooks/mouse/useRelativeMousePosition";
-import GlassContainer from "./components/GlassContainer/GlassContainer";
-import styles from "./LiquidGlass.module.scss";
+import type { WithBaseComponentProps } from "@/src/shared/types/base-component-props";
 import type { LiquidGlassSettings } from "./types/liquid-glass.type";
+
+import useComponentRef from "@/src/hooks/common/useComponentRef";
+import useRelativeMousePosition from "@/src/hooks/mouse/useRelativeMousePosition";
+import { useMemo, type RefObject } from "react";
+
+import GlassContainer from "./components/GlassContainer/GlassContainer";
+
+import clsx from "clsx";
+import styles from "./LiquidGlass.module.scss";
 
 type LiquidGlassProps = WithBaseComponentProps<
   {

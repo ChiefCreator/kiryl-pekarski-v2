@@ -1,5 +1,7 @@
 import type { LiquidGlassSettings } from "../../types/liquid-glass.type";
+
 import { getDisplacementMap } from "../../utils/getDisplacementMap";
+
 import styles from "./GlassFilter.module.scss";
 
 interface GlassFilterProps extends Pick<LiquidGlassSettings, "displacementScale" | "aberrationIntensity" | "mode"> {

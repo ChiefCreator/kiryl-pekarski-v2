@@ -1,13 +1,13 @@
-import type { BaseLayoutProps } from "@kiryl-pekarski/shared/types/base";
+import type { BaseLayoutProps } from "@/src/shared/types/base-component-props";
 import type { Metadata } from "next";
 
-import { APP } from "../src/configs/app.config";
+import Providers from "@/src/components/provider/Providers";
+
+import { cinematografica } from "@/src/assets/fonts/cinematografica";
+import { APP } from "@/src/configs/app.config";
 
 import "@/apps/frontend/src/assets/styles/index.scss";
 import clsx from "clsx";
-
-import { cinematografica } from "../src/assets/fonts/cinematografica";
-import Providers from "../src/components/provider/Providers";
 
 export const metadata: Metadata = {
   title: {
