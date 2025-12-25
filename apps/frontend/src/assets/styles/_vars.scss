@@ -23,6 +23,15 @@
   --color-neutral-contrast--lighten: #f0f0f0;
   --color-neutral-contrast--dark: #d9d9d9;
   --color-neutral-contrast--darken: #c2beba;
+
+  // Radius
+  --radius-2xs: 2px;
+  --radius-xs: 6px;
+  --radius-sm: 12px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-xl: 32px;
+  --radius-2xl: 48px;
 }
 
 @include max($mobile-l) {
