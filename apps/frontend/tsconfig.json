@@ -12,9 +12,17 @@
       }
     ],
     "paths": {
-      "@/*": ["./*"]
+      "@/*": ["./apps/frontend/*"]
     }
   },
-  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts", ".next/dev/types/**/*.ts", "**/*.mts"],
+  "include": [
+    "next-env.d.ts",
+    "**/*.ts",
+    "**/*.tsx",
+    ".next/types/**/*.ts",
+    ".next/dev/types/**/*.ts",
+    "**/*.mts",
+    "app/_components/Header/Header.module.module"
+  ],
   "exclude": ["node_modules"]
 }
