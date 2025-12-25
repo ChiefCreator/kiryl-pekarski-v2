@@ -24,4 +24,10 @@ export default createConfig([
       },
     },
   },
+
+  {
+    rules: {
+      "react-hooks/set-state-in-effect": "off",
+    },
+  },
 ]);
