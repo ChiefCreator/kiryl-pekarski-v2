@@ -28,6 +28,7 @@ export default function LiquidGlass({
   saturation = 130,
   aberrationIntensity = 2,
   mode = "prominent",
+  overlay = { enabled: true, mode: "dark" },
 }: LiquidGlassProps) {
   const liquidGlassRef = useComponentRef<HTMLDivElement>(externalRef);
   const mousePosition = useRelativeMousePosition<HTMLDivElement>(liquidGlassRef);
@@ -55,7 +56,8 @@ export default function LiquidGlass({
         saturation={saturation}
         aberrationIntensity={aberrationIntensity}
         size={size}
-        mode={mode}>
+        mode={mode}
+        overlay={overlay}>
         {children}
       </GlassContainer>
 

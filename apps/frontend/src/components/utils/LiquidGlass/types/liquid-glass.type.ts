@@ -6,4 +6,12 @@ export interface LiquidGlassSettings {
   saturation: number;
   aberrationIntensity: number;
   mode: Mode;
+  overlay?: OverlaySettings;
+}
+
+export interface OverlaySettings {
+  enabled?: boolean;
+  mode?: "light" | "dark";
+  bgColor?: string;
+  opacity?: number;
 }

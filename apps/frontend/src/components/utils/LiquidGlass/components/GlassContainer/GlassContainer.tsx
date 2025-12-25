@@ -27,6 +27,7 @@ export default memo(function GlassContainer({
   aberrationIntensity,
   size,
   mode,
+  overlay,
 }: GlassContainerProps) {
   const [shaderMapUrl, setShaderMapUrl] = useState<string | undefined>(undefined);
 
@@ -36,6 +37,12 @@ export default memo(function GlassContainer({
   const backdropStyle = {
     filter: isFirefox ? null : `url(#${filterId})`,
     backdropFilter: `blur(${blurAmount}px) saturate(${saturation}%)`,
+  } as React.CSSProperties;
+
+  const overlayStyle = {
+    display: !overlay?.enabled ? "none" : "block",
+    backgroundColor: overlay?.bgColor ?? (overlay?.mode === "dark" ? "#0f0f0f" : "#f0f0f0"),
+    opacity: overlay?.opacity ?? 0.3,
   } as React.CSSProperties;
 
   useEffect(() => {
@@ -57,6 +64,7 @@ export default memo(function GlassContainer({
 
       <div className={styles.glass}>
         <span className={styles.glassDistortion} style={{ ...backdropStyle }} />
+        <span className={styles.glassOverlay} style={{ ...overlayStyle }} />
 
         <div className={styles.glassContent}>{children}</div>
       </div>
