@@ -7,7 +7,7 @@ import { bebasNewPro } from "@/src/assets/fonts/bebas-new-pro";
 import { cinematografica } from "@/src/assets/fonts/cinematografica";
 import { APP } from "@/src/configs/app.config";
 
-import "@/apps/frontend/src/assets/styles/index.scss";
+import "@/src/assets/styles/index.scss";
 import clsx from "clsx";
 
 export const metadata: Metadata = {
