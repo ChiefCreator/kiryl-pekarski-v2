@@ -1,0 +1,33 @@
+.span {
+  font-size: 450px;
+}
+
+.page {
+  min-height: 200vh;
+}
+
+.header-wrapper {
+  position: fixed !important;
+  top: var(--container-padding);
+  width: 100%;
+}
+
+.bubble {
+  position: absolute;
+  left: 20%;
+  top: 73px;
+  background-color: red;
+  border-radius: 16px;
+  padding: 20px;
+}
+
+.glass {
+  position: absolute;
+  left: 20%;
+  top: 83px;
+  width: 40px;
+  height: 40px;
+  // background-color: red;
+  border-radius: 16px;
+  padding: 20px;
+}
