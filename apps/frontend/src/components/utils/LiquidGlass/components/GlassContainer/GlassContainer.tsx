@@ -41,7 +41,7 @@ export default memo(function GlassContainer({
 
   const overlayStyle = {
     display: !overlay?.enabled ? "none" : "block",
-    backgroundColor: overlay?.bgColor ?? (overlay?.mode === "dark" ? "#0f0f0f" : "#f0f0f0"),
+    backgroundColor: overlay?.bgColor ?? (overlay?.mode === "dark" ? "#0f0f0fff" : "#f0f0f0"),
     opacity: overlay?.opacity ?? 0.3,
   } as React.CSSProperties;
 
@@ -64,7 +64,7 @@ export default memo(function GlassContainer({
 
       <div className={styles.glass}>
         <span className={styles.glassDistortion} style={{ ...backdropStyle }} />
-        <span className={styles.glassOverlay} style={{ ...overlayStyle }} />
+        <span className={styles.glassOverlay} style={{ ...overlayStyle }} data-gooey />
 
         <div className={styles.glassContent}>{children}</div>
       </div>

@@ -1,0 +1,23 @@
+.gooey-wrapper {
+  position: relative;
+}
+
+.content {
+  z-index: 2;
+  position: relative;
+}
+
+.svg {
+  position: absolute;
+  inset: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.gooey {
+  display: block;
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+}
