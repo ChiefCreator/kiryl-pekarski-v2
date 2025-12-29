@@ -29,6 +29,7 @@ export default createConfig([
     rules: {
       "react-hooks/set-state-in-effect": "off",
       "react-hooks/refs": "off",
+      "@typescript-eslint/no-non-null-assertion": "off",
     },
   },
 ]);

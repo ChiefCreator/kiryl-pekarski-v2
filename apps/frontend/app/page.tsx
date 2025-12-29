@@ -1,6 +1,7 @@
 import GooeyWrapper from "@/src/components/utils/GooeyWrapper/GooeyWrapper";
 import Header from "./_components/Header/Header";
 
+import MainSection from "./_components/sections/MainSection/MainSection";
 import styles from "./page.module.scss";
 
 export default function Home() {
@@ -10,7 +11,7 @@ export default function Home() {
         <Header />
       </GooeyWrapper>
 
-      <span className={styles.span}>Kiryl Pekarski</span>
+      <MainSection />
     </div>
   );
 }
