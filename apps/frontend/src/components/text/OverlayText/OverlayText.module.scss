@@ -1,0 +1,31 @@
+.overlay-text {
+  position: relative;
+  display: inline-block;
+
+  color: var(--color-neutral-contrast);
+  text-transform: uppercase;
+
+  -webkit-text-stroke: 3px var(--color-neutral-contrast);
+
+  &_disable {
+    -webkit-text-stroke: unset;
+  }
+}
+
+.content {
+  display: inline-block;
+
+  &_behind {
+    position: relative;
+    z-index: -1;
+  }
+
+  &_frontend {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 0;
+
+    color: transparent;
+  }
+}
