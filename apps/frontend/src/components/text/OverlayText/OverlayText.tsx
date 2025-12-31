@@ -6,7 +6,7 @@ import clsx from "clsx";
 import styles from "./OverlayText.module.scss";
 
 interface OverlayTextProps extends BaseComponentProps {
-  children: string;
+  children?: string;
   enable?: boolean;
 }
 
