@@ -1,9 +1,7 @@
-"use client";
-
 import type { BaseComponentProps } from "@/src/shared/types/base-component-props";
 
 import Container from "@/src/components/utils/Container/Container";
-import Sculpture from "../../Sculpture/Sculpture";
+import SculptureWrapper from "./SculptureWrapper/SculptureWrapper";
 
 import OverlayText from "@/src/components/text/OverlayText/OverlayText";
 import { AUTHOR } from "@/src/configs/author.config";
@@ -16,9 +14,7 @@ export default function MainSection({ className }: BaseComponentProps) {
   return (
     <section className={clsx(styles.section, className)}>
       <Container className={styles.container}>
-        <div className={styles.sculptureWrapper}>
-          <Sculpture className={styles.sculpture} />
-        </div>
+        <SculptureWrapper />
 
         <div className={styles.content}>
           <h1 className={styles.title}>

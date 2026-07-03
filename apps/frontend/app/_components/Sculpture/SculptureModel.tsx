@@ -3,9 +3,9 @@
 import type * as THREE from "three";
 import type { GLTF } from "three/examples/jsm/Addons.js";
 
+import { useSculptureFlipOnScroll } from "@/app/_hooks/useSculptureFlipOnScroll";
 import { useGLTF } from "@react-three/drei";
 import { useFrame } from "@react-three/fiber";
-import { useRef } from "react";
 
 interface SculptureModelProps {
   rotationSpeed?: number;
@@ -26,12 +26,12 @@ export default function SculptureModel({
 }: SculptureModelProps) {
   const { nodes } = useGLTF("/3d/sculpture.glb") as unknown as GLTFResult;
 
-  const meshRef = useRef<THREE.Mesh>(null);
+  const { sculptureModelRef } = useSculptureFlipOnScroll();
 
   const headGeometry = nodes.FBHead001.geometry;
 
   useFrame(() => {
-    const mesh = meshRef.current;
+    const mesh = sculptureModelRef.current;
     if (!mesh) return null;
 
     const t = performance.now() * rotationSpeed;
@@ -39,7 +39,7 @@ export default function SculptureModel({
   });
 
   return (
-    <mesh castShadow receiveShadow geometry={headGeometry} ref={meshRef}>
+    <mesh castShadow receiveShadow geometry={headGeometry} ref={sculptureModelRef}>
       <meshPhysicalMaterial
         metalness={1}
         roughness={0}
